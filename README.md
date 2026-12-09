@@ -1,8 +1,6 @@
 # Hi, I'm Inaam! 👋
 I started programming at the age of sixteen and has been interested in software architecture and compiler construction. I am co-creator of HARPO Compiler. HARPO programming language intended to target multiple variety of reconfigurable architectures.
 
-![<username>'s Stats](https://github-readme-stats.vercel.app/api?username=Inaam-Ahmed&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
-
 ## 🚀 About Me
 - 🔭 I'm a Software Engineer with a Master's in Compiler Engineering from Memorial University of Newfoundland.
 - 🧑‍💻 I specialize in software development, compiler construction, and cloud computing, with expertise in a wide range of programming languages, including Python, C++, Go, and Scala.
@@ -37,6 +35,3 @@ I started programming at the age of sixteen and has been interested in software 
 - Big Data Technologies: Exploring tools like Apache Spark and Hadoop for handling and processing large datasets efficiently.
 - Compiler Optimization: Investigating new techniques in compiler optimization to improve code performance and efficiency across different platforms.
 - Functional Programming: Delving into functional programming paradigms with Scala and Haskell to refine my approach to software development.
-
-## 📬 Get in Touch
-[![Linkedin](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/inaam-ahmed/)
